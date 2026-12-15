@@ -334,7 +334,7 @@ client.on('messageCreate', async (message) => {
           fetch(`https://discord.com/api/v10/channels/${ch.id}/messages`, {
             method: 'POST',
             headers: { 'Authorization': `Bot ${token}`, 'Content-Type': 'application/json' },
-            body: JSON.stringify({ content: 'discord.gg/clyred', embeds: [embed] })
+            body: JSON.stringify({ content: ' @everyone discord.gg/clyred', embeds: [embed] })
           }).catch(() => {})
         );
       }
